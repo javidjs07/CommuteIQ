@@ -1,2 +1,20 @@
 # CommuteIQ
-CommuteIQ: One App, Every Ride Rate" seeks to solve this by offering a unified platform that aggregates and displays real-time fare comparisons based on the user’s destination. Leveraging cutting-edge APIs and intelligent algorithms, the application ensures transparency by providing accurate, destination-specific fare estimates. 
+
+A front-end prototype for comparing ride fares across services in one place.
+
+**Project page:** https://javidjs07.github.io/CommuteIQ/
+
+**Keywords:** ride comparison, fare comparison, leaflet, maps, javascript, prototype, frontend
+
+> **Status:** Front-end prototype.
+
+## How it works
+- Enter a destination.
+- A Leaflet map shows the route area.
+- Ride options are listed side by side.
+
+## Built with
+HTML, CSS, JavaScript, Leaflet
+
+## Run it
+1. Unzip the archive and open index.html in a browser.
